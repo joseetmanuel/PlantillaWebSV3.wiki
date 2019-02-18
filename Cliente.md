@@ -292,7 +292,7 @@ NA
 
 ## postInsertaClienteEntidad
 #### Objetivo
-Insertar un Contrato
+Insertar un Cliente Entidad
 
 #### Url 
     http://localhost:1000/cliente/postInsertaClienteEntidad
