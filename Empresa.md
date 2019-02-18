@@ -99,7 +99,7 @@ Actualiza la Empresa
 
 ## deleteEmpresa
 #### Objetivo
-Actualiza la Empresa
+Elimina una Empresa
 
 #### Url 
     http://localhost:1000/empresa/deleteEmpresa
