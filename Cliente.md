@@ -9,6 +9,9 @@ Obtener todos los Clientes
 #### Request
 NA
 
+### Ejemplo de una petición mediante postman
+
+
 #### Response
 ```
 {
