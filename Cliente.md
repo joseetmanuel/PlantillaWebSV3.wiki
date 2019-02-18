@@ -11,6 +11,7 @@ NA
 
 ### Ejemplo de una petición mediante postman
 
+![](http://189.204.141.199:8080/mediawiki/images/thumb/c/c2/GetClientes.PNG/1200px-GetClientes.PNG)
 
 #### Response
 ```
@@ -31,6 +32,10 @@ Obtener a un cliente por idCliente
 #### Request
 NA
 
+### Ejemplo de una petición mediante postman
+
+![](http://189.204.141.199:8080/mediawiki/images/a/a2/GetClientePorId.PNG)
+
 #### Response
 ```
 {
@@ -47,6 +52,19 @@ Insertar un Cliente
 #### Url 
     http://localhost:1000/cliente/postInsertaCliente
 #### Request
+En el body debe mandarse los siguientes paraetros.
+
+| Nombre|Obligatorio| Tipo de dato|Descripción|
+| --- |--- |--- | --- |
+| nombre | true | string | Nombre del Cliente |
+| activo | true | bit | Status del Cliente |
+| rfcEmpresa | true | string | Rfc de la empresa |
+| idUsuario | true | int | Id del usuario |
+
+### Ejemplo de una petición mediante postman
+
+![](http://189.204.141.199:8080/mediawiki/images/d/df/PostInsertaCliente.PNG)
+
 ```
 {
   "nombre":  string,
@@ -78,6 +96,20 @@ Actualiza un Cliente
 #### Url 
     http://localhost:1000/cliente/putActualizaCliente
 #### Request
+En el body debe mandarse los siguientes paraetros.
+
+| Nombre|Obligatorio| Tipo de dato|Descripción|
+| --- |--- |--- | --- |
+| idCliente | true | int | id del Cliente a actualizar |
+| nombre | true | string | Nombre del Cliente |
+| activo | true | bit | Status del Cliente |
+| rfcEmpresa | true | string | Rfc de la empresa |
+| idUsuario | true | int | Id del usuario |
+
+### Ejemplo de una petición mediante postman.
+
+![](http://189.204.141.199:8080/mediawiki/images/e/e9/PutActualizaCliente.PNG)
+
 ```
 {
   "idCliente": int,
@@ -104,6 +136,16 @@ Elimina un Cliente
 #### Url 
     http://localhost:1000/cliente/deleteCliente
 #### Request
+En el body debe mandarse los siguientes parametros.
+
+| Nombre|Obligatorio| Tipo de dato|Descripción|
+| --- |--- |--- | --- |
+| idCliente | true | int | Id del cliente que se va a eliminar |
+
+###  Ejemplo de una petición mediante postman.
+
+![](http://189.204.141.199:8080/mediawiki/images/5/59/DeleteCliente.PNG)
+
 ```
 {
   "idCliente": int
@@ -134,6 +176,10 @@ Obtener todos los Contratos
 #### Request
 NA
 
+### Ejemplo de una petición mediante postman.
+
+![](http://189.204.141.199:8080/mediawiki/images/a/a9/GetContratos.PNG)
+
 #### Response
 ```
 {
@@ -153,6 +199,10 @@ Obtener a un contrato por numeroContrato
 #### Request
 NA
 
+### Ejemplo de una petición mediante postman.
+
+![](http://189.204.141.199:8080/mediawiki/images/4/4b/GetContratoPorNumero.PNG)
+
 #### Response
 ```
 {
@@ -169,6 +219,22 @@ Insertar un Contrato
 #### Url 
     http://localhost:1000/cliente/postInsertaContrato
 #### Request
+En el body debe mandarse los siguientes parametros.
+
+| Nombre|Obligatorio| Tipo de dato|Descripción|
+| --- |--- |--- | --- |
+| idCliente | true | int | id del Cliente |
+| numeroContrato | true | string | Numero del contrato (PK) |
+| descripcion | true | string | Descripción del contrato |
+| fechaInicio | true | datetime | Fecha de inicio del contrato |
+| fechaFin | true | datetime | Fecha de termino del contrato |
+| activo | true | bit | Estatus del contrato |
+| idUsuario | true | int | Id del usuario |
+
+### Ejemplo de una petición mediante postman.
+
+![](http://189.204.141.199:8080/mediawiki/images/9/9c/PostInsertaContrato.PNG)
+
 ```
 {
   "idCliente": int,
@@ -203,6 +269,22 @@ Actualiza un Contrato
 #### Url 
     http://localhost:1000/cliente/putActualizaContrato
 #### Request
+En el body debe mandarse los siguientes parametros.
+
+| Nombre|Obligatorio| Tipo de dato|Descripción|
+| --- |--- |--- | --- |
+| idCliente | true | int | id del Cliente |
+| numeroContrato | true | string | Numero del contrato que se va a actualizar |
+| descripcion | true | string | Descripción del contrato |
+| fechaInicio | true | datetime | Fecha de inicio del contrato |
+| fechaFin | true | datetime | Fecha de termino del contrato |
+| activo | true | bit | Estatus del contrato |
+| idUsuario | true | int | Id del usuario |
+
+### Ejemplo de una petición mediante postman.
+
+![](http://189.204.141.199:8080/mediawiki/images/6/65/PutActualizaContrato.PNG)
+
 ```
 {
   "idCliente": int,
@@ -231,6 +313,16 @@ Elimina un Contrato
 #### Url 
     http://localhost:1000/cliente/deleteContrato
 #### Request
+En el body debe mandarse los siguientes parametros.
+
+| Nombre|Obligatorio| Tipo de dato|Descripción|
+| --- |--- |--- | --- |
+| numeroContrato | true | string | numero del contrato que se va a eliminar |
+
+### Ejemplo de una petición mediante postman.
+
+![](http://189.204.141.199:8080/mediawiki/images/b/bc/DeleteContrato.PNG)
+
 ```
 {
   "numeroContrato": string
@@ -265,6 +357,10 @@ Obtener todos los ClienteEntidad
 #### Request
 NA
 
+### Ejemplo de una petición mediante postman.
+
+![](http://189.204.141.199:8080/mediawiki/images/e/ee/GetClienteEntidad.PNG)
+
 #### Response
 ```
 {
@@ -284,6 +380,10 @@ Obtener a un cliente entidad por rfcClienteEntidad
 #### Request
 NA
 
+### Ejemplo de una petición mediante postman.
+
+![](http://189.204.141.199:8080/mediawiki/images/8/89/GetClienteEntidadPorRfc.PNG)
+
 #### Response
 ```
 {
@@ -300,6 +400,35 @@ Insertar un Cliente Entidad
 #### Url 
     http://localhost:1000/cliente/postInsertaClienteEntidad
 #### Request
+En el body debe mandarse los siguientes parametros.
+
+| Nombre|Obligatorio| Tipo de dato|Descripción|
+| --- |--- |--- | --- |
+| idCliente | true | int | id del cliente |
+| rfcClienteEntidad | true | string | rfc del cliente entidad |
+| razonSocial | true | string | Razón social del cliente entidad |
+| nombreComercial | true | string | Nombre comercial del cliente entidad |
+| idTipoPersona | true | int | id del tipo de persona cliente entidad |
+| idLogo | true | int | id Logo cliente entidad |
+| personaContacto | true | string | Contacto de Cliente entidad |
+| telefono | true | string | Telefono de cliente entidad |
+| email | true | string | Correo del Cliente Entidad |
+| pais | true | string | Pais del cliente entidad |
+| estado | true | string | Estado del Cliente entidad |
+| ciudad | true | string | Ciudad del Cliente entidad |
+| delegacion | true | string | Delegación del Cliente entidad |
+| colonia | true | string | Colonia del Cliente entidad |
+| calle | true | string | Calle del Cliente entidad |
+| numInt | true | string | Numero interior del Cliente entidad |
+| numExt | true | string | Numero exterior del Cliente entidad |
+| cp | true | string | Codigo Postal del Cliente entidad |
+| activo | true | bit | Estatus del Cliente entidad |
+| idUsuario | true | int | id Usuario del Cliente entidad |
+
+### Ejemplo de una petición mediante postman.
+
+![](http://189.204.141.199:8080/mediawiki/images/5/5f/PostInsertaClienteEntidad.PNG)
+
 ```
 {
   "idCliente" : int,
@@ -347,6 +476,35 @@ Actualiza un ClienteEntidad
 #### Url 
     http://localhost:1000/cliente/putActualizaClienteEntidad
 #### Request
+En el body debe mandarse los siguientes parametros.
+
+| Nombre|Obligatorio| Tipo de dato|Descripción|
+| --- |--- |--- | --- |
+| idCliente | true | int | id del cliente |
+| rfcClienteEntidad | true | string | rfc del cliente entidad del que se va a Actualizar |
+| razonSocial | true | string | Razón social del cliente entidad |
+| nombreComercial | true | string | Nombre comercial del cliente entidad |
+| idTipoPersona | true | int | id del tipo de persona cliente entidad |
+| idLogo | true | int | id Logo cliente entidad |
+| personaContacto | true | string | Contacto de Cliente entidad |
+| telefono | true | string | Telefono de cliente entidad |
+| email | true | string | Correo del Cliente Entidad |
+| pais | true | string | Pais del cliente entidad |
+| estado | true | string | Estado del Cliente entidad |
+| ciudad | true | string | Ciudad del Cliente entidad |
+| delegacion | true | string | Delegación del Cliente entidad |
+| colonia | true | string | Colonia del Cliente entidad |
+| calle | true | string | Calle del Cliente entidad |
+| numInt | true | string | Numero interior del Cliente entidad |
+| numExt | true | string | Numero exterior del Cliente entidad |
+| cp | true | string | Codigo Postal del Cliente entidad |
+| activo | true | bit | Estatus del Cliente entidad |
+| idUsuario | true | int | id Usuario del Cliente entidad |
+
+### Ejemplo de una petición mediante postman.
+
+![](http://189.204.141.199:8080/mediawiki/images/d/d4/PutActualizaClienteEntidad.PNG)
+
 ```
 {
   "idCliente" : int,
@@ -388,6 +546,16 @@ Elimina un ClienteEntidad
 #### Url 
     http://localhost:1000/cliente/deleteClienteEntidad
 #### Request
+En el body debe mandarse los siguientes parametros.
+
+| Nombre|Obligatorio| Tipo de dato|Descripción|
+| --- |--- |--- | --- |
+| rfcClienteEntidad | true | string | Rfc del cliente entidad a eliminar |
+
+### Ejemplo de una petición mediante postman.
+
+![](http://189.204.141.199:8080/mediawiki/images/e/e5/DeleteClienteEntidad.PNG)
+
 ```
 {
   "rfcClienteEntidad": string
