@@ -131,12 +131,12 @@ En el body debe mandarse los siguientes paraetros.
 
 ## deleteCliente
 #### Objetivo
-Elimina un Cliente
+Elimina un Cliente o varios Clientes
 
 #### Url 
-    http://localhost:1000/cliente/deleteCliente
+    http://{server}:{port}/cliente/deleteCliente?data='<Ids><idCliente>20</idCliente></Ids>'
 #### Request
-En el body debe mandarse los siguientes parametros.
+Recibe por la url el id del cliente(s) que se van a eliminar.
 
 | Nombre|Obligatorio| Tipo de dato|Descripción|
 | --- |--- |--- | --- |
@@ -144,20 +144,19 @@ En el body debe mandarse los siguientes parametros.
 
 ###  Ejemplo de una petición mediante postman.
 
-![](http://189.204.141.199:8080/mediawiki/images/5/59/DeleteCliente.PNG)
-
-```
-{
-  "idCliente": int
-}
-```
+![](http://189.204.141.199:8080/mediawiki/images/b/b5/DeleteClientes.PNG)
 
 #### Response
 ```
 {
-  "error": "",
-  "excepcion": "",
-  "recordsets": [[{Eliminado}]]
+    "error": "",
+    "recordsets": [
+        [
+            {
+                "ok": "Eliminado"
+            }
+        ]
+    ]
 }
 ```
 
@@ -359,7 +358,7 @@ NA
 
 ### Ejemplo de una petición mediante postman.
 
-![](http://189.204.141.199:8080/mediawiki/images/e/ee/GetClienteEntidad.PNG)
+![](http://189.204.141.199:8080/mediawiki/images/3/32/GetClienteEntidadN.PNG)
 
 #### Response
 ```
